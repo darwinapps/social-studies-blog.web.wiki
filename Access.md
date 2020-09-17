@@ -17,3 +17,8 @@ port: 22
 user: socialstudies578844844.wordpress.com
 pass: a7ZIX1ltuuN2HaJ9G01L
 ```
+### Wordpress admin console
+```
+user: dsemashko@darwinapps.com
+pass: fCoQggOXLxYmaiKC4jGuAM(J
+```
